@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Profile Scraper</title>
+
+  <style>
+    body {
+      width: 240px;
+      padding: 16px;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #ffffff;
+      border-radius: 18px;
+      box-sizing: border-box;
+    }
+
+    h3 {
+      text-align: center;
+      margin: 0 0 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(10px);
+      border-radius: 14px;
+      padding: 14px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 12px;
+      border-radius: 12px;
+      border: none;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      background: linear-gradient(135deg, #4CAF50, #2ecc71);
+      color: white;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 14px rgba(46, 204, 113, 0.5);
+    }
+
+    button:active {
+      transform: translateY(0);
+      box-shadow: none;
+    }
+
+    .msg {
+      margin-top: 10px;
+      font-size: 12.5px;
+      text-align: center;
+      opacity: 0.9;
+    }
+
+    .footer {
+      margin-top: 10px;
+      font-size: 10px;
+      text-align: center;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+
+<body>
+  <h3>Profile Scraper</h3>
+
+  <div class="card">
+    <button id="sendBtn">Send Page to Backend</button>
+    <div class="msg" id="message"></div>
+  </div>
+
+  <div class="footer">Powered by Node.js & Sequelize</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
